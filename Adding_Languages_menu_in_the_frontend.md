@@ -6,14 +6,14 @@ You can modify them to produce a GET request or write your own and use it too :)
 Here is the work-flow for adding a Languages menu: 
 
 1. Go to your theme modules section.
-2. Click on "Add module".
-3. From the "Module type" dropdown select Navigation/Languages menu.
-4. Expand the "Template Settings" subpallete and from the "Navigation template" dropdown select "nav_18nl10n_language_icon_menu" or "nav_18nl10n_language_select_menu" or better use nav_18nl10n_links_language_icon_menu.
-5. Click on "Save and close".
-6. Go to the Layout section and edit the layout(s) on which you want the "Language menu" to appear.
-7. Add yet another row with dropdowns and select the column or custom section were you want the menu to appear. Select the newly added module too :).
+1. Click on "Add module".
+1. From the "Module type" dropdown select Navigation/Languages menu.
+1. Expand the "Template Settings" subpallete and from the "Navigation template" dropdown select "nav_18nl10n_language_icon_menu" or "nav_18nl10n_language_select_menu" or better use nav_18nl10n_links_language_icon_menu.
+1. Click on "Save and close".
+1. Go to the Layout section and edit the layout(s) on which you want the "Language menu" to appear.
+1. Add yet another row with dropdowns and select the column or custom section were you want the menu to appear. Select the newly added module too :).
 
-Example: {{http://bitbucket.org/k.berov/i18nl10n/wiki/img/layout_languages_menu.png}}
+Example: ![Screenshot](img/layout_languages_menu.png)
 
 Show some creativity and copy the menu template from TL_ROOT/system/modules/i18nl10n/templates to where you keep your frontend templates.
 Edit it by setting style="display:none" to the radio button and you are done. Now clicking on the flag will switch your page language.
@@ -38,10 +38,10 @@ Example:
 
 }}}
 
-Result: {{http://bitbucket.org/kberov/i18nl10n/wiki/img/languages_menu_frontend_no_radio.png}}
+Result: ![Screenshot](img/languages_menu_frontend_no_radio.png)
 
 All well and good but there is still something missing.
 Let us see how to make [our main menu multilingual](Making_main_menu_multilingual).
 
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

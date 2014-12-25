@@ -4,18 +4,18 @@ Folgende Punkte sind dabei noch zu beachten:
 * Inhaltselemente können über die Filterleiste nach Sprachen gefiltert werden.
 * Zwischen den Inhaltselementen gibt es keine logische Verknüpfung. Das Modul weiss also nicht, welche Übersetzung zu welchem "Ursprungselement" gehört, oder zu welchem Element noch Übersetzungen fehlen.
 
-{{img/v1/content_en.png|Inhaltselemente Ansicht}}
+![Inhaltselemente Ansicht](img/v1/content_en.png)
 
-{{img/v1/content_form_en.png|L10N Optionen für Inhaltselemente}}
+![L10N Optionen für Inhaltselemente](img/v1/content_form_en.png)
 
 ###  Arbeiten mit Artikeln
 
-{{img/v1/article_en.png|Artikel Ansicht}}
+![Artikel Ansicht](img/v1/article_en.png)
 
 * In der Artikel und Inhaltselement Ansicht ist dank den Flaggen-Symbolen einfach zu erkennen, in welcher Sprache die Inhalte vorhanden sind.
 * Für Artikel können/müssen keine Sprachvarianten angelegt werden.
 
-----
+
 Weiter zu [Nachrichten und andere Module übersetzen](v1_modules_de)
 
 

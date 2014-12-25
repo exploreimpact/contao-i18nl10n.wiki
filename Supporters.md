@@ -10,5 +10,5 @@ Here is a (hopefully growing) list of people that contributed in one or another 
 * [tuxlifan](https://bitbucket.org/tuxlifan), [Andreas](https://bitbucket.org/k.berov/i18nl10n/issue/32/some-improvements-on-german-language),..
 
 I really hope this last to grow more!..
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

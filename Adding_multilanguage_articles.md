@@ -13,25 +13,25 @@ With i18nl10n you only need to create separate news archives and modules for eac
 
 First go to your home page using the Articles menu item in the back-end and create an article in the right column. This article will display a list of news items in the current language of the page.
 
-{{img/v0-4/ml_article_news_lists.png|Article for news lists}}
+![Article for news lists](img/v0-4/ml_article_news_lists.png)
 
 In this article you will create one content element for each language and set 
 its "Include settings" to "Module".
-{{img/v0-4/ml_article_news_lists_content.png|Multi-language news lists}}
+![Multi-language news lists](img/v0-4/ml_article_news_lists_content.png)
 
 Each of these modules shows news items from an archive. Note that you will need to create one news archive per language. Here is how the module form should look while editing it.
 
-{{img/v0-4/ml_article_news_lists_content_module.png|Multi-language news module}}
+![Multi-language news module](img/v0-4/ml_article_news_lists_content_module.png)
 
 Now you simply can set a column in your home layout to display articles from that column:
 
-{{img/v0-4/ml_article_news_lists_layout.png|Multi-language layout}}
+![Multi-language layout](img/v0-4/ml_article_news_lists_layout.png)
 
 Show some creativeness and experiment with other modules like Registration Form!
 
 ##  Inserting multi-language articles using custom HTML.
 Sometimes you need to put the content of an article in several pages.
-This is usually done using insert tags ([http://www.contao.org/en/insert-tags.html])
+This is usually done using insert tags ([http://www.contao.org/en/insert-tags.html](http://www.contao.org/en/insert-tags.html))
 To add an article containing multi-language content use the 
 {{insert_i18nl10n_article::*}} instead of the {{insert_article::*}}.
 
@@ -43,5 +43,5 @@ To add an article containing multi-language content use the
 }}}
 
 Have fun!
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

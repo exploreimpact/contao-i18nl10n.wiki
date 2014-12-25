@@ -20,7 +20,7 @@ Bevor wir die nötigen Einstellungen für das i18nl10n Modul vornehmen, solltest
 * Die Option "Standardsprache" gibt nochmals die Fallback-Sprache der Root-Seite wieder
 * Abschliessend //kann// noch **eine** der Optionen "Alias mit Sprachkürzel erweitern" oder "Die Sprache zur URL hinzufügen" gewählt werden
 
-{{img/v1/settings_de.png|Erweiterte Formularmaske der Contao-Einstellungen}}
+![Erweiterte Formularmaske der Contao-Einstellungen](img/v1/settings_de.png)
 
 
 ###  Möglichkeiten der Konfiguration
@@ -61,7 +61,7 @@ NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
 }}}
 
 
-----
+
 Weiter zu den [Frontend-Modulen](v1_fe_module_de)
 
 

@@ -10,7 +10,7 @@ There are two ways to install the extension
 1. In the backend click  on **Extension manager** in the left menu and then click on **Update database** in the upper right corner on the screen. A new table is added to the database "tl_page_i18nl10n". This is where we store translated page titles and descriptions. "tl_articles" and "tl_content" are altered - a new field "language" is added to them.
 
 You will see a new item in your left menu just under "Site Structure"
-{{http://bitbucket.org/k.berov/i18nl10n/wiki/img/ml_pages_left_menu.png|Multilanguage Pages left menu item}}
+![Multilanguage Pages left menu item](img/ml_pages_left_menu.png)
 
 **Note**: do not forget to set appropriate permissions so the web server can read the folder and the files in it.
 
@@ -25,5 +25,5 @@ The result should be the same as seen on the screen-shot above.
 You are done with installation.
 
 Now we are going to [set up](Settings) the extension so we can use it.
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

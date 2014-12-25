@@ -2,11 +2,11 @@
 Bevor Übersetzungen im Frontend ausgegeben werden können ist es zwingend die entsprechenden Sprachvarianten als Mehrsprachige Seite im gleichnamigen Modul anzulegen.
 Das Hinzufügen von Übersetzungen über das Backend-Modul //Mehrsprachige Seiten// zu einer Seite funktioniert gleich wie das Hinzufügen von Artikeln zu einer Seite. Die Erfassungsmaske für eine Seitenübersetzung gleicht zum grössten Teil der Erfassungsmaske für eine neue Seite.
 
-{{img/v1/page_basic_form_en.png|Erweiterte Erfassungsmaske der Seitenstruktur}}
+![Erweiterte Erfassungsmaske der Seitenstruktur](img/v1/page_basic_form_en.png)
 
-{{img/v1/page_en.png|Baumansicht des BE-Moduls Mehrsprachige Seiten}}
+![Baumansicht des BE-Moduls Mehrsprachige Seiten](img/v1/page_en.png)
 
-{{img/v1/page_form_en.png|Erweiterte Erfassungsmaske des BE-Moduls Mehrsprachige Seiten}}
+![Erweiterte Erfassungsmaske des BE-Moduls Mehrsprachige Seiten](img/v1/page_form_en.png)
 
 ###  Besonderheiten
 * **Alias**
@@ -17,7 +17,7 @@ Das Hinzufügen von Übersetzungen über das Backend-Modul //Mehrsprachige Seite
     ** Es ist auch möglich die Standardsprachen Version einer Seite auszublenden. Dazu kann in der entsprechenden Seite die Option (//L10N veröffentlichen//) deaktiviert werden.
     ** **ACHTUNG:** In diesem Fall wird ein 404 Fehler beim Aufrufen der Seite in dieser Sprache ausgegeben, da es keinen Fallback gibt!
 
-----
+
 Weiter zu [Inhaltselemente übersetzen](v1_content_de)
 
 

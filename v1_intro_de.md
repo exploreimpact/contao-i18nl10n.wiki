@@ -33,7 +33,7 @@ Mit dem i18nl10n Modul lässt sich der Inhalt einer mehrsprachigen Website einfa
 Um die Mehrsprachigkeit mit i18nl10n auf deiner Seite zu Verwalten musst du das Modul zuerst [installieren](v1_install_de) und anschliessend [konfigurieren](v1_settings_de). Um die Übersetzungen fortlaufend zu prüfen macht es anschliessend zuerst einmal ein [Sprachwahl-Modul](language_selection_de) für das Frontend anzulegen und ein geeignetes Template für das [Navigationsmenü](v1_navigation_de) zu wählen. Anschliessend kannst du Übersetzungen für deine [Seiten](v1_page_de), [Inhalte](v1_content_de) und [Nachrichten](v1_news_de) anlegen.
 
 
-----
+
 Weiter zur [Installation](v1_install_de)
 
 

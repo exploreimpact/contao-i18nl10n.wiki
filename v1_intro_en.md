@@ -30,7 +30,7 @@ The i18nl10n extension lets you handle your content in an easier way.
 ###  Using the extension
 To manage your multilingual website with i18nl10n you need to [install](v1_install_de) and [setup](v1_settings_de) the extension first. Next, it makes sense to create a [language switch](language_selection_de) and choose the desired [navigation](v1_navigation_de) template for your front end to check your translations while creating them. The you need to create localizations for your [pages](v1_page_de), [contents](v1_content_de) and, if needed, [news](v1_news_de).
 
-----
+
 Continue with the [installation](v1_install_de)
 
 

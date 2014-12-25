@@ -16,15 +16,15 @@ Es gibt zwei Möglichkeiten das i18nl10n Modul zu installieren
 
 ###  Manuell
 1. Lade das für deine Contao Installation neuste Intallations-Paket als ZIP-Datei herunter
-## Contao Erweiterungsliste: [https://contao.org/de/extension-list/view/i18nl10n.html](https://contao.org/de/extension-list/view/i18nl10n.html)
-## Modul Repository: [https://bitbucket.org/verstaerker/i18nl10n/downloads](https://bitbucket.org/verstaerker/i18nl10n/downloads) > Tags
+## Contao Erweiterungsliste: [https://wwwcontao.org/de/extension-list/view/i18nl10n.html](https://wwwcontao.org/de/extension-list/view/i18nl10n.html)
+## Modul Repository: [https://www.github.com/verstaerker/i18nl10n](https://www.github.org/verstaerker/i18nl10n/downloads) > Tags
 1. Entpacke die ZIP Datei und kopiere den Unterordner i18nl10n in das Verzeichnis /path/to/installation/system/modules
 ## Contao Erweiterungliste-ZIP: ZIP_FOLDER/TL_ROOT/system/modules/i18nl10n
 ## Modul Repository: ZIP_FOLDER/src/system/modules/i18nl10n
 1. Vor dem nächsten Schritt unbedingt prüfen, ob Contao Schreibrecht auf den neu kopierten Ordner besitzt!
 1. Im Contao über die Erweiterungsverwaltung die Funktion "Datenbank aktualisieren" ausführen um die nötigen Tabellen anzulegen und ein Initialisierungsscript zu durchlaufen
 
-----
+
 Weiter zur [Konfiguration](v1_settings_de)
 
 

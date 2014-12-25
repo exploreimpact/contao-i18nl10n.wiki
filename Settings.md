@@ -13,7 +13,7 @@ We need to make some decisions:
 The extension works well with "URL suffix" and requires that "Disable page alias usage" is unchecked.
 
 Here is how it should look: 
-{{img/v0-4/tl_settings.png}}
+![Screenshot](img/v0-4/tl_settings.png)
 
 
 Although not mandatory it is good idea to get and install Contao Core translations for those languages so you can have some commonly used strings in front-end translated.
@@ -22,5 +22,5 @@ The translations can be found [at the bottom of the download page](http://www.co
 
 Now we are ready to [translate our pages](Adding_languages_to_a_page).
 
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

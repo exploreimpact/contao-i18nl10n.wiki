@@ -7,7 +7,7 @@ Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden 
 1. Über //Layout/Themes > Frontend-Module// ein Nachrichten-Modul pro Sprache anlegen
 1. Alle Module auf der gewünschten Seite und mit Angabe der entsprechenden Sprache über ein Inhaltselement //Modul// in die Seite einbinden
 
-{{img/v1/news_en.png|Nachrichtenarchive nach Sprache getrennt als Inhaltselement des Typs Modul eingebunden}}
+![Nachrichtenarchive nach Sprache getrennt als Inhaltselement des Typs Modul eingebunden](img/v1/news_en.png)
 
 ###  Internationalisierte Module
 * Um ein beliebiges Modul mehrsprachig anzubieten, wird das entsprechende Modul pro Sprache angelegt und dann jeweils als Inhaltselement //Modul// auf der gewünschten Seiten unter Angabe der zugehörigen Sprache in die Seite eingebunden
@@ -24,7 +24,7 @@ Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden 
       )
 }}}
 
-----
+
 Zurück zur [Übersicht](v1_de)
 
 

@@ -17,5 +17,5 @@ The official support for //i18nl10n// in Isotope is planned for version
 
 In the front-end product languages are selected depending on the current page language.
 
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

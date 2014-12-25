@@ -21,8 +21,8 @@ Feel free to contact me so I can give you write access to this guide if you have
 
 
 ###  [Supporters](Supporters)
-//
-//
+
+
 Have fun!
-----
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

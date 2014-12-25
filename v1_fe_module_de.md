@@ -21,7 +21,7 @@ Folgende Templates stehen zur Auswahl:
 * nav_i18nl10n
     ** Lokalisierung, Internationalisierung
 
-{{img/v1/module_nav_en.png|Ein sprachabhängiges Navigationstemplate zuweisen}}
+![Ein sprachabhängiges Navigationstemplate zuweisen](img/v1/module_nav_en.png)
 
 ###  Sprachwahl
 Ebenfalls in den Frontend-Modulen des gewünschten Themes (//Layout/Themes > Frontend-Module//) **kann** jetzt noch eine Sprachwahl für das Frontend als Modul erzeugt werden:
@@ -35,7 +35,7 @@ Ebenfalls in den Frontend-Modulen des gewünschten Themes (//Layout/Themes > Fro
     ** Nur Flagge
     ** Keinen Style anwenden
 
-{{img/v1/module_lang_en.png|Eine Sprachwahl einrichten}}
+![Eine Sprachwahl einrichten](img/v1/module_lang_en.png)
 
 ###  Modul einbinden
 Sobald eines oder beide der oben genannten Module erstellt wurden können sie pro Layout (//Layout/Themes > Layout > [Layout-Name]//) an der gewünschten Position mit der Option //Frontend-Module > Eingebundene Modul// ausgegeben werden. Natürlich können diese Module auf Wunsch auch als Inhaltselement in einem Artikel verwendet werden.
@@ -43,7 +43,7 @@ Sobald eines oder beide der oben genannten Module erstellt wurden können sie pr
 ###  Besonderheiten
 * Für die korrekte Ausgabe von Breadcrumbs müssen keine Einstellungen vorgenommen werden.
 
-----
+
 Weiter zur [Seiten übersetzen](v1_page_de)
 
 
