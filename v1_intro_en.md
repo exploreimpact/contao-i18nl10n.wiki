@@ -32,6 +32,6 @@ To manage your multilingual website with i18nl10n you need to [install](v1_insta
 
 ----
 Continue with the [installation](v1_install_de)
-\\
-\\
+
+
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

@@ -26,6 +26,6 @@ Es gibt zwei Möglichkeiten das i18nl10n Modul zu installieren
 
 ----
 Weiter zur [Konfiguration](v1_settings_de)
-\\
-\\
+
+
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

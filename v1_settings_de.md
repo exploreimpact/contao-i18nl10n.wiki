@@ -26,35 +26,35 @@ Bevor wir die nötigen Einstellungen für das i18nl10n Modul vornehmen, solltest
 ###  Möglichkeiten der Konfiguration
 
 ####  Frontend-Einstellungen
-**URLs umschreiben**\\
+**URLs umschreiben**
 {{{
 JA: http://www.mysite.com/...
 NEIN: http://www.mysite.com/index.php/...
 }}}
 
 **Die Sprache zur URL hinzufügen**
-\\Nicht unterstützt!
+Nicht unterstützt!
 
-**Auto_item aktivieren**\\
+**Auto_item aktivieren**
 {{{
 JA: http://www.mysite.com/index.php/news/artikel.html
 NEIN: http://www.mysite.com/index.php/news/item/artikel.html
 }}}
 
-**Keine Seitenaliase verwenden**\\
+**Keine Seitenaliase verwenden**
 {{{
 JA: http://www.mysite.com/index.php?id=2
 NEIN: http://www.mysite.com/index.php/alias.html
 }}}
 
 ####  Mehrsprachige Inhalte (i18nl10n)
-**Alias mit Sprachkürzel erweitern**\\
+**Alias mit Sprachkürzel erweitern**
 {{{
 JA: http://www.mysite.com/index.php/inhalt.de.html
 NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
 }}}
 
-**Die Sprache zur URL hinzufügen**\\
+**Die Sprache zur URL hinzufügen**
 {{{
 JA: http://www.mysite.com/index.php/de/inhalt.html
 NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
@@ -63,6 +63,6 @@ NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
 
 ----
 Weiter zu den [Frontend-Modulen](v1_fe_module_de)
-\\
-\\
+
+
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

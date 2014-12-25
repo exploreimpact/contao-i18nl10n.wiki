@@ -6,8 +6,8 @@ Feel free to contact me so I can give you write access to this guide if you have
 ##  Contao 3
 ### [Deutsch](v1_de)
 ###  [Roadmap](contao3-roadmap)
-\\
-\\
+
+
 ##  Contao 2.11
 ###  [Intro](Intro)
 ###  [Installation](Installation)
@@ -18,8 +18,8 @@ Feel free to contact me so I can give you write access to this guide if you have
 ###  [Adding Languages menu in the frontend](Adding_Languages_menu_in_the_frontend)
 ###  [Making main menu multilingual](Making_main_menu_multilingual)
 ###  [Making it work with Isotope eCommerce](Making_it_work_with_Isotope_eCommerce)
-\\
-\\
+
+
 ###  [Supporters](Supporters)
 //
 //

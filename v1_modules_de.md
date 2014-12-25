@@ -26,6 +26,6 @@ Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden 
 
 ----
 Zurück zur [Übersicht](v1_de)
-\\
-\\
+
+
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.
