@@ -4,13 +4,13 @@ Im Gegensatz zu den Artikeln können News (noch) nicht mehrsprachige erstellt we
 ###  Internationalisierte Nachrichten
 Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden folgende Schritte benötigt:
 1. Ein Nachrichtenarchiv pro Sprache anlegen
-1. Über //Layout/Themes > Frontend-Module// ein Nachrichten-Modul pro Sprache anlegen
-1. Alle Module auf der gewünschten Seite und mit Angabe der entsprechenden Sprache über ein Inhaltselement //Modul// in die Seite einbinden
+1. Über *Layout/Themes > Frontend-Module* ein Nachrichten-Modul pro Sprache anlegen
+1. Alle Module auf der gewünschten Seite und mit Angabe der entsprechenden Sprache über ein Inhaltselement *Modul* in die Seite einbinden
 
 ![Nachrichtenarchive nach Sprache getrennt als Inhaltselement des Typs Modul eingebunden](img/v1/news_en.png)
 
 ###  Internationalisierte Module
-* Um ein beliebiges Modul mehrsprachig anzubieten, wird das entsprechende Modul pro Sprache angelegt und dann jeweils als Inhaltselement //Modul// auf der gewünschten Seiten unter Angabe der zugehörigen Sprache in die Seite eingebunden
+* Um ein beliebiges Modul mehrsprachig anzubieten, wird das entsprechende Modul pro Sprache angelegt und dann jeweils als Inhaltselement *Modul* auf der gewünschten Seiten unter Angabe der zugehörigen Sprache in die Seite eingebunden
 
 
 ###  Internationalisierte Custom Content Elements (RockSolid)

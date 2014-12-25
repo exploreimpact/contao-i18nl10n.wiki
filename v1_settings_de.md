@@ -18,7 +18,7 @@ Bevor wir die nötigen Einstellungen für das i18nl10n Modul vornehmen, solltest
     ** Die Reihenfolge der Sprachen legt auch die Reihenfolge in der Sprachwahl des Frontends fest
     ** Es können jeder Zeit neue Sprachen hinzugefügt oder nicht mehr benötigte entfernt werden
 * Die Option "Standardsprache" gibt nochmals die Fallback-Sprache der Root-Seite wieder
-* Abschliessend //kann// noch **eine** der Optionen "Alias mit Sprachkürzel erweitern" oder "Die Sprache zur URL hinzufügen" gewählt werden
+* Abschliessend *kann* noch **eine** der Optionen "Alias mit Sprachkürzel erweitern" oder "Die Sprache zur URL hinzufügen" gewählt werden
 
 ![Erweiterte Formularmaske der Contao-Einstellungen](img/v1/settings_de.png)
 

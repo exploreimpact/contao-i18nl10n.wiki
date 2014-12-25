@@ -12,7 +12,7 @@ Das i18nl10n Modul kennt drei "Arten" von Navigationen
 * Lokalisierte & internationalisierte Navigation
     ** Jede Sprache zeigt nur die verfügbaren Navigationspunkte in der entsprechenden Übersetzung.
 
-Für jede der oben genannten Optionen stellt i18nl10n ein Template zur Verfügung. Dieses im Backend von Contao über //Layout/Themes > Frontend-Module// im entsprechenden Frontend-Modul mit der Option "Navigationstemplate" festgelegt werden. Wurde noch kein Frontend-Modul vom Typ "Navigationsmenü" angelegt, kannst du das vor der Auswahl des Templates noch tun.
+Für jede der oben genannten Optionen stellt i18nl10n ein Template zur Verfügung. Dieses im Backend von Contao über *Layout/Themes > Frontend-Module* im entsprechenden Frontend-Modul mit der Option "Navigationstemplate" festgelegt werden. Wurde noch kein Frontend-Modul vom Typ "Navigationsmenü" angelegt, kannst du das vor der Auswahl des Templates noch tun.
 Folgende Templates stehen zur Auswahl:
 * nav_default (Standard)
     ** Keine Lokalisierung, keine Internationalisierung
@@ -24,12 +24,12 @@ Folgende Templates stehen zur Auswahl:
 ![Ein sprachabhängiges Navigationstemplate zuweisen](img/v1/module_nav_en.png)
 
 ###  Sprachwahl
-Ebenfalls in den Frontend-Modulen des gewünschten Themes (//Layout/Themes > Frontend-Module//) **kann** jetzt noch eine Sprachwahl für das Frontend als Modul erzeugt werden:
-1. Über die Funktion //Neues Modul// ein neues Frontend-Modul vom Typ //Sprachwahl// aus der Kategorie //i18nl10n//
-1. Lege bei //Template// fest wie die Sprachwahl gerendert werden soll:
-    ** lang_default: Als Listenelement(<ul>)
-    ** lang_select: Als DropDown (<select>)
-1. Falls du dich für //lang_default// entschieden hast, kannst du dich noch entscheiden, ob und welchen mitgelieferten Style du auf das Modul anwenden möchtest:
+Ebenfalls in den Frontend-Modulen des gewünschten Themes (*Layout/Themes > Frontend-Module*) **kann** jetzt noch eine Sprachwahl für das Frontend als Modul erzeugt werden:
+1. Über die Funktion *Neues Modul* ein neues Frontend-Modul vom Typ *Sprachwahl* aus der Kategorie *i18nl10n*
+1. Lege bei *Template* fest wie die Sprachwahl gerendert werden soll:
+    ** lang_default: Als Listenelement (&lt;ul&rt;)
+    ** lang_select: Als DropDown (&lt;select&rt;)
+1. Falls du dich für *lang_default* entschieden hast, kannst du dich noch entscheiden, ob und welchen mitgelieferten Style du auf das Modul anwenden möchtest:
     ** Flagge & Beschriftung
     ** Nur Beschriftung
     ** Nur Flagge
@@ -38,7 +38,7 @@ Ebenfalls in den Frontend-Modulen des gewünschten Themes (//Layout/Themes > Fro
 ![Eine Sprachwahl einrichten](img/v1/module_lang_en.png)
 
 ###  Modul einbinden
-Sobald eines oder beide der oben genannten Module erstellt wurden können sie pro Layout (//Layout/Themes > Layout > [Layout-Name]//) an der gewünschten Position mit der Option //Frontend-Module > Eingebundene Modul// ausgegeben werden. Natürlich können diese Module auf Wunsch auch als Inhaltselement in einem Artikel verwendet werden.
+Sobald eines oder beide der oben genannten Module erstellt wurden können sie pro Layout (*Layout/Themes > Layout > [Layout-Name]*) an der gewünschten Position mit der Option *Frontend-Module > Eingebundene Modul* ausgegeben werden. Natürlich können diese Module auf Wunsch auch als Inhaltselement in einem Artikel verwendet werden.
 
 ###  Besonderheiten
 * Für die korrekte Ausgabe von Breadcrumbs müssen keine Einstellungen vorgenommen werden.

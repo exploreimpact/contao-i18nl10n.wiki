@@ -1,5 +1,5 @@
 ##  Inhaltselemente übersetzen
-Die Verwaltung von übersetzten Inhaltselementen ist besonders einfach. Es kann einfach ein bestehendes Inhaltselement beliebigen Typs kopiert oder neu erstellt werden. Die Sprachzuweisung wird über die mit der Installation des Moduls neu hinzugefügten Option //L10N Einstellungen > Sprache// gesteuert. Jedem Element kann eine Sprache oder "Alle Sprachen" zugewiesen werden.
+Die Verwaltung von übersetzten Inhaltselementen ist besonders einfach. Es kann einfach ein bestehendes Inhaltselement beliebigen Typs kopiert oder neu erstellt werden. Die Sprachzuweisung wird über die mit der Installation des Moduls neu hinzugefügten Option *L10N Einstellungen > Sprache* gesteuert. Jedem Element kann eine Sprache oder "Alle Sprachen" zugewiesen werden.
 Folgende Punkte sind dabei noch zu beachten:
 * Inhaltselemente können über die Filterleiste nach Sprachen gefiltert werden.
 * Zwischen den Inhaltselementen gibt es keine logische Verknüpfung. Das Modul weiss also nicht, welche Übersetzung zu welchem "Ursprungselement" gehört, oder zu welchem Element noch Übersetzungen fehlen.

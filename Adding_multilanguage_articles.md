@@ -4,7 +4,7 @@ An article is simply a container for content elements which can be **localized/t
 The article can be added to any page. 
 
 In an article you can have one or more content elements
-which can be //localized// (displayed in a specific language version of a page). The content elements can hold references to modules. This is the functionality which //i18nl10n// exploits to display localized versions of modules. For some modules you do not need to create a language specific instance (e.g. Login Form), because it uses localized messages directly from the system. For other modules you need to do so, because they display some of their fields (e.g. Title) or display data which is not localized.
+which can be *localized* (displayed in a specific language version of a page). The content elements can hold references to modules. This is the functionality which *i18nl10n* exploits to display localized versions of modules. For some modules you do not need to create a language specific instance (e.g. Login Form), because it uses localized messages directly from the system. For other modules you need to do so, because they display some of their fields (e.g. Title) or display data which is not localized.
 
 ##  Adding multi-language news list to your home page.
 
