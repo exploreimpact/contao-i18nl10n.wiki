@@ -16,8 +16,8 @@ Es gibt zwei Möglichkeiten das i18nl10n Modul zu installieren
 
 ###  Manuell
 1. Lade das für deine Contao Installation neuste Intallations-Paket als ZIP-Datei herunter
-## Contao Erweiterungsliste: [[https://contao.org/de/extension-list/view/i18nl10n.html]]
-## Modul Repository: [[https://bitbucket.org/verstaerker/i18nl10n/downloads]] > Tags
+## Contao Erweiterungsliste: [https://contao.org/de/extension-list/view/i18nl10n.html]
+## Modul Repository: [https://bitbucket.org/verstaerker/i18nl10n/downloads] > Tags
 1. Entpacke die ZIP Datei und kopiere den Unterordner i18nl10n in das Verzeichnis /path/to/installation/system/modules
 ## Contao Erweiterungliste-ZIP: ZIP_FOLDER/TL_ROOT/system/modules/i18nl10n
 ## Modul Repository: ZIP_FOLDER/src/system/modules/i18nl10n
@@ -25,7 +25,7 @@ Es gibt zwei Möglichkeiten das i18nl10n Modul zu installieren
 1. Im Contao über die Erweiterungsverwaltung die Funktion "Datenbank aktualisieren" ausführen um die nötigen Tabellen anzulegen und ein Initialisierungsscript zu durchlaufen
 
 ----
-Weiter zur [[v1_settings_de|Konfiguration]]
+Weiter zur [Konfiguration](v1_settings_de)
 \\
 \\
-Entwicklung mit einer [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|Spende]] oder einem [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|Geschenk]] unterstützen.
+Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

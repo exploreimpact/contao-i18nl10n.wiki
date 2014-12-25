@@ -62,7 +62,7 @@ NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
 
 
 ----
-Weiter zu den [[v1_fe_module_de|Frontend-Modulen]]
+Weiter zu den [Frontend-Modulen](v1_fe_module_de)
 \\
 \\
-Entwicklung mit einer [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|Spende]] oder einem [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|Geschenk]] unterstützen.
+Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

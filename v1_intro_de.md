@@ -30,11 +30,11 @@ Mit dem i18nl10n Modul lässt sich der Inhalt einer mehrsprachigen Website einfa
 
 
 ###  Verwendung
-Um die Mehrsprachigkeit mit i18nl10n auf deiner Seite zu Verwalten musst du das Modul zuerst [[v1_install_de|installieren]] und anschliessend [[v1_settings_de|konfigurieren]]. Um die Übersetzungen fortlaufend zu prüfen macht es anschliessend zuerst einmal ein [[language_selection_de|Sprachwahl-Modul]] für das Frontend anzulegen und ein geeignetes Template für das [[v1_navigation_de|Navigationsmenü]] zu wählen. Anschliessend kannst du Übersetzungen für deine [[v1_page_de|Seiten]], [[v1_content_de|Inhalte]] und [[v1_news_de|Nachrichten]] anlegen.
+Um die Mehrsprachigkeit mit i18nl10n auf deiner Seite zu Verwalten musst du das Modul zuerst [installieren](v1_install_de) und anschliessend [konfigurieren](v1_settings_de). Um die Übersetzungen fortlaufend zu prüfen macht es anschliessend zuerst einmal ein [Sprachwahl-Modul](language_selection_de) für das Frontend anzulegen und ein geeignetes Template für das [Navigationsmenü](v1_navigation_de) zu wählen. Anschliessend kannst du Übersetzungen für deine [Seiten](v1_page_de), [Inhalte](v1_content_de) und [Nachrichten](v1_news_de) anlegen.
 
 
 ----
-Weiter zur [[v1_install_de|Installation]]
+Weiter zur [Installation](v1_install_de)
 \\
 \\
-Entwicklung mit einer [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|Spende]] oder einem [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|Geschenk]] unterstützen.
+Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

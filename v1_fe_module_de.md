@@ -44,7 +44,7 @@ Sobald eines oder beide der oben genannten Module erstellt wurden können sie pr
 * Für die korrekte Ausgabe von Breadcrumbs müssen keine Einstellungen vorgenommen werden.
 
 ----
-Weiter zur [[v1_page_de|Seiten übersetzen]]
+Weiter zur [Seiten übersetzen](v1_page_de)
 \\
 \\
-Entwicklung mit einer [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|Spende]] oder einem [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|Geschenk]] unterstützen.
+Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

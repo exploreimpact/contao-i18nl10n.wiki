@@ -16,7 +16,7 @@ Folgende Punkte sind dabei noch zu beachten:
 * Für Artikel können/müssen keine Sprachvarianten angelegt werden.
 
 ----
-Weiter zu [[v1_modules_de|Nachrichten und andere Module übersetzen]]
+Weiter zu [Nachrichten und andere Module übersetzen](v1_modules_de)
 \\
 \\
-Entwicklung mit einer [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|Spende]] oder einem [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|Geschenk]] unterstützen.
+Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

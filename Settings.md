@@ -18,9 +18,9 @@ Here is how it should look:
 
 Although not mandatory it is good idea to get and install Contao Core translations for those languages so you can have some commonly used strings in front-end translated.
 
-The translations can be found [[http://www.contao.org/download.html|at the bottom of the download page]] on [[http://www.contao.org/|contao.org]].
+The translations can be found [at the bottom of the download page](http://www.contao.org/download.html) on [contao.org](http://www.contao.org/).
 
-Now we are ready to [[Adding_languages_to_a_page|translate our pages]].
+Now we are ready to [translate our pages](Adding_languages_to_a_page).
 
 ----
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

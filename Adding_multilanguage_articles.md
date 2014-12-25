@@ -31,7 +31,7 @@ Show some creativeness and experiment with other modules like Registration Form!
 
 ##  Inserting multi-language articles using custom HTML.
 Sometimes you need to put the content of an article in several pages.
-This is usually done using insert tags ([[http://www.contao.org/en/insert-tags.html]])
+This is usually done using insert tags ([http://www.contao.org/en/insert-tags.html])
 To add an article containing multi-language content use the 
 {{insert_i18nl10n_article::*}} instead of the {{insert_article::*}}.
 
@@ -44,4 +44,4 @@ To add an article containing multi-language content use the
 
 Have fun!
 ----
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

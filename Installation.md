@@ -24,6 +24,6 @@ The result should be the same as seen on the screen-shot above.
 
 You are done with installation.
 
-Now we are going to [[Settings|set up]] the extension so we can use it.
+Now we are going to [set up](Settings) the extension so we can use it.
 ----
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

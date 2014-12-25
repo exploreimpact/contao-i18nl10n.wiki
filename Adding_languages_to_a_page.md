@@ -6,8 +6,8 @@ specific to the language in which you translate the given page.
 The tree might look like the following: 
 {{img/v0-4/mlpages.png}}
 
-Now you can [[Adding_multilanguage_articles|add articles]] in which you will put your localized content elements.
-Then you can [[Translating_Content_elements|translate your content elements]].
+Now you can [translate your content elements](Translating_Content_elements) in which you will put your localized content elements.
+Then you can [translate your content elements](Translating_Content_elements).
 
 ##  Localized aliases
 
@@ -23,7 +23,7 @@ For example:
 
 {{img/v0-4/i18nl10n_aliases.png}}
 
-This feature was sponsored by [[http://www.icoaching.ch/|icoaching]].
+This feature was sponsored by [icoaching](http://www.icoaching.ch/).
 I would like to thank them for this gift to the community!
 
 ##  Page localizations visibility
@@ -46,4 +46,4 @@ not be shown too.
 To hide (unpublish) a page localizations(L10N) for a specific language uncheck its corresponding "Publish page" checkbox.
 
 ----
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

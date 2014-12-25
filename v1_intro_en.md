@@ -28,10 +28,10 @@ The i18nl10n extension lets you handle your content in an easier way.
 
 
 ###  Using the extension
-To manage your multilingual website with i18nl10n you need to [[v1_install_de|install]] and [[v1_settings_de|setup]] the extension first. Next, it makes sense to create a [[language_selection_de|language switch]] and choose the desired [[v1_navigation_de|navigation]] template for your front end to check your translations while creating them. The you need to create localizations for your [[v1_page_de|pages]], [[v1_content_de|contents]] and, if needed, [[v1_news_de|news]].
+To manage your multilingual website with i18nl10n you need to [install](v1_install_de) and [setup](v1_settings_de) the extension first. Next, it makes sense to create a [language switch](language_selection_de) and choose the desired [navigation](v1_navigation_de) template for your front end to check your translations while creating them. The you need to create localizations for your [pages](v1_page_de), [contents](v1_content_de) and, if needed, [news](v1_news_de).
 
 ----
-Continue with the [[v1_install_de|installation]]
+Continue with the [installation](v1_install_de)
 \\
 \\
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

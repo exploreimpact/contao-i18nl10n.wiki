@@ -2,7 +2,7 @@ To leverage the full functionality of the extension you should add a menu in you
 If you are familiar with how to add frontend modules to your pages and layouts, you will feel at home with this one too.
 The extension offers tree ways (templates) to switch page languages in the frontend - a select dropdown menu, a menu with flag icons and a links-based menu with flag icons.
 The first two make POST requests to the site to switch the language while the last produces a GET request when you click on a flag.
-You can modify them to produce a GET request or write your own and use it too :). [[https://bitbucket.org/kberov/i18nl10n/issue/59/modified-template-to-work-without|Here]] is an example.
+You can modify them to produce a GET request or write your own and use it too :). [Here](https://bitbucket.org/kberov/i18nl10n/issue/59/modified-template-to-work-without) is an example.
 Here is the work-flow for adding a Languages menu: 
 
 1. Go to your theme modules section.
@@ -41,7 +41,7 @@ Example:
 Result: {{http://bitbucket.org/kberov/i18nl10n/wiki/img/languages_menu_frontend_no_radio.png}}
 
 All well and good but there is still something missing.
-Let us see how to make [[Making_main_menu_multilingual|our main menu multilingual]].
+Let us see how to make [our main menu multilingual](Making_main_menu_multilingual).
 
 ----
-Support this project by making a [[https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC|donation]] or sending a [[http://www.amazon.de/registry/wishlist/9K0HMLQ1327M|gift]].
+Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).
