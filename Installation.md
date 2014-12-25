@@ -1,13 +1,13 @@
 There are two ways to install the extension
-# By hand
-# Using the Contao Extension repository module
+1. By hand
+1. Using the Contao Extension repository module
 
-=== By Hand ===
+###  By Hand
 
-# Download the latest release (Contao_i18nl10n_xxxxx_xx.zip)
-# Unzip the downloaded file. A new folder Contao_i18nl10n_xxxxx_xx is created.
-# Copy the folder Contao_i18nl10n_xxxxx_xx/TL_ROOT/system/modules/i18nl10n into /were/you/installed/contao/system/modules/
-# In the backend click  on **Extension manager** in the left menu and then click on **Update database** in the upper right corner on the screen. A new table is added to the database "tl_page_i18nl10n". This is where we store translated page titles and descriptions. "tl_articles" and "tl_content" are altered - a new field "language" is added to them.
+1. Download the latest release (Contao_i18nl10n_xxxxx_xx.zip)
+1. Unzip the downloaded file. A new folder Contao_i18nl10n_xxxxx_xx is created.
+1. Copy the folder Contao_i18nl10n_xxxxx_xx/TL_ROOT/system/modules/i18nl10n into /were/you/installed/contao/system/modules/
+1. In the backend click  on **Extension manager** in the left menu and then click on **Update database** in the upper right corner on the screen. A new table is added to the database "tl_page_i18nl10n". This is where we store translated page titles and descriptions. "tl_articles" and "tl_content" are altered - a new field "language" is added to them.
 
 You will see a new item in your left menu just under "Site Structure"
 {{http://bitbucket.org/k.berov/i18nl10n/wiki/img/ml_pages_left_menu.png|Multilanguage Pages left menu item}}
@@ -16,7 +16,7 @@ You will see a new item in your left menu just under "Site Structure"
 
 
 
-=== Using the Extension Repository ===
+###  Using the Extension Repository
 
 Just click on the "Extension catalog" menu item, find the extension and click **Install**.
 Finish the wizard by updating the database.

@@ -1,19 +1,19 @@
-== Nachrichten und andere Module übersetzen ==
+##  Nachrichten und andere Module übersetzen
 Im Gegensatz zu den Artikeln können News (noch) nicht mehrsprachige erstellt werden. Trotzdem ist es möglich auf einer Mehrsprachigen Seite Nachrichten in den verschiedenen Sprachen direkt auf einer Seite anzubieten.
 
-=== Internationalisierte Nachrichten ===
+###  Internationalisierte Nachrichten
 Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden folgende Schritte benötigt:
-# Ein Nachrichtenarchiv pro Sprache anlegen
-# Über //Layout/Themes > Frontend-Module// ein Nachrichten-Modul pro Sprache anlegen
-# Alle Module auf der gewünschten Seite und mit Angabe der entsprechenden Sprache über ein Inhaltselement //Modul// in die Seite einbinden
+1. Ein Nachrichtenarchiv pro Sprache anlegen
+1. Über //Layout/Themes > Frontend-Module// ein Nachrichten-Modul pro Sprache anlegen
+1. Alle Module auf der gewünschten Seite und mit Angabe der entsprechenden Sprache über ein Inhaltselement //Modul// in die Seite einbinden
 
 {{img/v1/news_en.png|Nachrichtenarchive nach Sprache getrennt als Inhaltselement des Typs Modul eingebunden}}
 
-=== Internationalisierte Module ===
+###  Internationalisierte Module
 * Um ein beliebiges Modul mehrsprachig anzubieten, wird das entsprechende Modul pro Sprache angelegt und dann jeweils als Inhaltselement //Modul// auf der gewünschten Seiten unter Angabe der zugehörigen Sprache in die Seite eingebunden
 
 
-=== Internationalisierte Custom Content Elements (RockSolid) ===
+###  Internationalisierte Custom Content Elements (RockSolid)
 * Um ein Custom Content Element von Rocksolid mehrsprachig anzubieten, muss das Template lediglich um folgende Zeilen ergänzt werden:
 
 {{{

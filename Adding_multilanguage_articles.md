@@ -6,7 +6,7 @@ The article can be added to any page.
 In an article you can have one or more content elements
 which can be //localized// (displayed in a specific language version of a page). The content elements can hold references to modules. This is the functionality which //i18nl10n// exploits to display localized versions of modules. For some modules you do not need to create a language specific instance (e.g. Login Form), because it uses localized messages directly from the system. For other modules you need to do so, because they display some of their fields (e.g. Title) or display data which is not localized.
 
-== Adding multi-language news list to your home page. ==
+##  Adding multi-language news list to your home page.
 
 You usually create a separate layout per language for your home page. Then create separate news archives for each language. Then you put the corresponding module (news-list) in the right column. 
 With i18nl10n you only need to create separate news archives and modules for each language.
@@ -29,7 +29,7 @@ Now you simply can set a column in your home layout to display articles from tha
 
 Show some creativeness and experiment with other modules like Registration Form!
 
-== Inserting multi-language articles using custom HTML. ==
+##  Inserting multi-language articles using custom HTML.
 Sometimes you need to put the content of an article in several pages.
 This is usually done using insert tags ([[http://www.contao.org/en/insert-tags.html]])
 To add an article containing multi-language content use the 

@@ -9,7 +9,7 @@ The tree might look like the following:
 Now you can [[Adding_multilanguage_articles|add articles]] in which you will put your localized content elements.
 Then you can [[Translating_Content_elements|translate your content elements]].
 
-== Localized aliases ==
+##  Localized aliases
 
 In version 0.4 were added some noticeable features.
 
@@ -26,13 +26,13 @@ For example:
 This feature was sponsored by [[http://www.icoaching.ch/|icoaching]].
 I would like to thank them for this gift to the community!
 
-== Page localizations visibility ==
+##  Page localizations visibility
 
 You can easily toggle page localizations visibility right from the "Multilanguage Pages" (L10N) tree view.
 
 {{img/v0-4/toggle_visibility.png}}
 
-== Hide default language page ==
+##  Hide default language page
 
 You can also hide the default language version for a page.
 This is handy when you want to show some pages in certain languages only.

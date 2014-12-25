@@ -1,4 +1,4 @@
-== i18nl10n for Contao 3: Roadmap ==
+##  i18nl10n for Contao 3: Roadmap
 Version 1.0.0 (released in October 2014)
 * Support for Pages, Articles
 * Improved backend information

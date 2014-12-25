@@ -1,28 +1,28 @@
-== Installation ==
+##  Installation
 
 Es gibt zwei Möglichkeiten das i18nl10n Modul zu installieren
 * Über den Contao Erweiterungskatalog
 * Manuell
 
 
-=== Erweiterungskatalog ===
-# Im Backend das Modul "Erweiterungskatalog" öffnen
-# Nach "i18nl10n" suchen
-# Den entsprechenden Eintrag öffnen und über "Installieren" der Contao-Installation hinzufügen
-# Anschliessend solltest du aufgefordert werden die Datenbank zu aktualisieren
+###  Erweiterungskatalog
+1. Im Backend das Modul "Erweiterungskatalog" öffnen
+1. Nach "i18nl10n" suchen
+1. Den entsprechenden Eintrag öffnen und über "Installieren" der Contao-Installation hinzufügen
+1. Anschliessend solltest du aufgefordert werden die Datenbank zu aktualisieren
 ## Sollte dies nicht geschehen unbedingt "Erweiterungsverwaltung > Datenbank aktualisieren" ausführen!
-# Wurde das Modul installiert, wurde dem Menü der Backend Module der Punkt "Mehrsprachige Seiten" hinzugefügt
+1. Wurde das Modul installiert, wurde dem Menü der Backend Module der Punkt "Mehrsprachige Seiten" hinzugefügt
 
 
-=== Manuell ===
-# Lade das für deine Contao Installation neuste Intallations-Paket als ZIP-Datei herunter
+###  Manuell
+1. Lade das für deine Contao Installation neuste Intallations-Paket als ZIP-Datei herunter
 ## Contao Erweiterungsliste: [[https://contao.org/de/extension-list/view/i18nl10n.html]]
 ## Modul Repository: [[https://bitbucket.org/verstaerker/i18nl10n/downloads]] > Tags
-# Entpacke die ZIP Datei und kopiere den Unterordner i18nl10n in das Verzeichnis /path/to/installation/system/modules
+1. Entpacke die ZIP Datei und kopiere den Unterordner i18nl10n in das Verzeichnis /path/to/installation/system/modules
 ## Contao Erweiterungliste-ZIP: ZIP_FOLDER/TL_ROOT/system/modules/i18nl10n
 ## Modul Repository: ZIP_FOLDER/src/system/modules/i18nl10n
-# Vor dem nächsten Schritt unbedingt prüfen, ob Contao Schreibrecht auf den neu kopierten Ordner besitzt!
-# Im Contao über die Erweiterungsverwaltung die Funktion "Datenbank aktualisieren" ausführen um die nötigen Tabellen anzulegen und ein Initialisierungsscript zu durchlaufen
+1. Vor dem nächsten Schritt unbedingt prüfen, ob Contao Schreibrecht auf den neu kopierten Ordner besitzt!
+1. Im Contao über die Erweiterungsverwaltung die Funktion "Datenbank aktualisieren" ausführen um die nötigen Tabellen anzulegen und ein Initialisierungsscript zu durchlaufen
 
 ----
 Weiter zur [[v1_settings_de|Konfiguration]]

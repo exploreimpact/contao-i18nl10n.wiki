@@ -5,13 +5,13 @@ The first two make POST requests to the site to switch the language while the la
 You can modify them to produce a GET request or write your own and use it too :). [[https://bitbucket.org/kberov/i18nl10n/issue/59/modified-template-to-work-without|Here]] is an example.
 Here is the work-flow for adding a Languages menu: 
 
-# Go to your theme modules section.
-# Click on "Add module".
-# From the "Module type" dropdown select Navigation/Languages menu.
-# Expand the "Template Settings" subpallete and from the "Navigation template" dropdown select "nav_18nl10n_language_icon_menu" or "nav_18nl10n_language_select_menu" or better use nav_18nl10n_links_language_icon_menu.
-#Click on "Save and close".
-#Go to the Layout section and edit the layout(s) on which you want the "Language menu" to appear.
-#Add yet another row with dropdowns and select the column or custom section were you want the menu to appear. Select the newly added module too :). 
+1. Go to your theme modules section.
+2. Click on "Add module".
+3. From the "Module type" dropdown select Navigation/Languages menu.
+4. Expand the "Template Settings" subpallete and from the "Navigation template" dropdown select "nav_18nl10n_language_icon_menu" or "nav_18nl10n_language_select_menu" or better use nav_18nl10n_links_language_icon_menu.
+5. Click on "Save and close".
+6. Go to the Layout section and edit the layout(s) on which you want the "Language menu" to appear.
+7. Add yet another row with dropdowns and select the column or custom section were you want the menu to appear. Select the newly added module too :).
 
 Example: {{http://bitbucket.org/k.berov/i18nl10n/wiki/img/layout_languages_menu.png}}
 
