@@ -31,4 +31,5 @@ This extension makes you work less.
 To make your site multi-lingual, you first need to [install](Installation) *i18nl10n* and then [configure](Settings) it. After that you will have to localize your [pages](Adding languages to a page) and [content](Translating Content elements). To allow users to switch the language of
 the pages, you will need to create and configure the ["Languages menu"](Adding Languages menu in the frontend) frontend module.
 
+***
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

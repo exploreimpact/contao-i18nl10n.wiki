@@ -36,5 +36,5 @@ Um die Mehrsprachigkeit mit i18nl10n auf deiner Seite zu Verwalten musst du das 
 
 Weiter zur [Installation](v1_install_de)
 
-
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

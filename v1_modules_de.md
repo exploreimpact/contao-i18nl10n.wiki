@@ -16,16 +16,16 @@ Um mit dem i18nl10n Nachrichten in mehreren Sprachen ausgeben zu können werden 
 ###  Internationalisierte Custom Content Elements (RockSolid)
 * Um ein Custom Content Element von Rocksolid mehrsprachig anzubieten, muss das Template lediglich um folgende Zeilen ergänzt werden:
 
-{{{
+<pre><code>
 #!php
       'language' => array(
         'label' => array('Sprache', 'Bitte eine der verfügbaren Sprachen wählen'),
         'inputType' => 'standardField',
       )
-}}}
+</pre></code>
 
 
 Zurück zur [Übersicht](v1_de)
 
-
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

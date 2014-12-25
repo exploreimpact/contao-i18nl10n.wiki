@@ -7,4 +7,5 @@
 1. [Inhaltselemente übersetzen](v1_content_de)
 1. [Nachrichten und andere Module übersetzen](v1_modules_de)
 
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

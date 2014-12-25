@@ -46,5 +46,5 @@ Sobald eines oder beide der oben genannten Module erstellt wurden können sie pr
 
 Weiter zur [Seiten übersetzen](v1_page_de)
 
-
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

@@ -18,5 +18,5 @@ Folgende Punkte sind dabei noch zu beachten:
 
 Weiter zu [Nachrichten und andere Module übersetzen](v1_modules_de)
 
-
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

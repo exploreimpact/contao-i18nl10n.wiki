@@ -21,7 +21,7 @@ Alternatively you could describe the style in a separate CSS file where you keep
 
 Example:
 
-{{{
+<pre><code>
 #!CSS
 .mod_i18nl10nnav { padding-left:5px; }
 
@@ -36,12 +36,12 @@ Example:
 .mod_i18nl10nnav form label {cursor:pointer;}
 .mod_i18nl10nnav form input.language {display:none;}
 
-}}}
+</pre></code>
 
 Result: ![Screenshot](img/languages_menu_frontend_no_radio.png)
 
 All well and good but there is still something missing.
 Let us see how to make [our main menu multilingual](Making_main_menu_multilingual).
 
-
+***
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

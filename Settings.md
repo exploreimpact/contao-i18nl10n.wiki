@@ -22,5 +22,5 @@ The translations can be found [at the bottom of the download page](http://www.co
 
 Now we are ready to [translate our pages](Adding_languages_to_a_page).
 
-
+***
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

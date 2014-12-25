@@ -45,5 +45,5 @@ not be shown too.
 
 To hide (unpublish) a page localizations(L10N) for a specific language uncheck its corresponding "Publish page" checkbox.
 
-
+***
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).

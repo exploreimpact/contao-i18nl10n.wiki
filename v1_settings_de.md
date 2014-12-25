@@ -27,42 +27,42 @@ Bevor wir die nötigen Einstellungen für das i18nl10n Modul vornehmen, solltest
 
 ####  Frontend-Einstellungen
 **URLs umschreiben**
-{{{
+<pre><code>
 JA: http://www.mysite.com/...
 NEIN: http://www.mysite.com/index.php/...
-}}}
+</pre></code>
 
 **Die Sprache zur URL hinzufügen**
 Nicht unterstützt!
 
 **Auto_item aktivieren**
-{{{
+<pre><code>
 JA: http://www.mysite.com/index.php/news/artikel.html
 NEIN: http://www.mysite.com/index.php/news/item/artikel.html
-}}}
+</pre></code>
 
 **Keine Seitenaliase verwenden**
-{{{
+<pre><code>
 JA: http://www.mysite.com/index.php?id=2
 NEIN: http://www.mysite.com/index.php/alias.html
-}}}
+</pre></code>
 
 ####  Mehrsprachige Inhalte (i18nl10n)
 **Alias mit Sprachkürzel erweitern**
-{{{
+<pre><code>
 JA: http://www.mysite.com/index.php/inhalt.de.html
 NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
-}}}
+</pre></code>
 
 **Die Sprache zur URL hinzufügen**
-{{{
+<pre><code>
 JA: http://www.mysite.com/index.php/de/inhalt.html
 NEIN: http://www.mysite.com/index.php/inhalt.html?language=de
-}}}
+</pre></code>
 
 
 
 Weiter zu den [Frontend-Modulen](v1_fe_module_de)
 
-
+***
 Entwicklung mit einer [Spende](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) oder einem [Geschenk](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M) unterstützen.

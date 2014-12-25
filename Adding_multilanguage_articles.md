@@ -35,13 +35,14 @@ This is usually done using insert tags ([http://www.contao.org/en/insert-tags.ht
 To add an article containing multi-language content use the 
 {{insert_i18nl10n_article::*}} instead of the {{insert_article::*}}.
 
-{{{
+<pre><code>
 #!HTML
 <p>Inserted article from other page</p>
 {{insert_i18nl10n_article::id_or_alias}}
 
-}}}
+</pre></code>
 
 Have fun!
 
+***
 Support this project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LKBSGHXHS6CLC) or sending a [gift](http://www.amazon.de/registry/wishlist/9K0HMLQ1327M).
