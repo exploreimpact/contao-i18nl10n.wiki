@@ -3,20 +3,20 @@ Bevor wir die nötigen Einstellungen für das i18nl10n Modul vornehmen, solltest
 * Was wird die Fallbacksprache deiner Seite sein?
 * Welche Sprachen müssen neben der Fallbacksprache zur Auswahl stehen?
 * Wie sollen die Seitenpfade aussehen?
-    ** http://www.mysite.com/de/inhalt.html
-    ** http://www.mysite.com/inhalt.de.html
-    ** http://www.mysite.com/inhalt.html?language=de
-    ** http://www.mysite.com/index.php/de/inhalt.html
-    ** http://www.mysite.com/index.php?id=8&language=de
+    * http://www.mysite.com/de/inhalt.html
+    * http://www.mysite.com/inhalt.de.html
+    * http://www.mysite.com/inhalt.html?language=de
+    * http://www.mysite.com/index.php/de/inhalt.html
+    * http://www.mysite.com/index.php?id=8&language=de
 
 * Vor der Konfiguration solltest du über deine Root-Seite prüfen, ob die gewünschte Fallback-Sprache eingestellt ist
-    ** **WARNUNG:** Aktuell kann es noch zu Problemen kommen, wenn die Sprache der Rootseite nachträglich geändert wird, da Contao die restlichen Seiten nicht mit der neuen anpasst!
+    * **WARNUNG:** Aktuell kann es noch zu Problemen kommen, wenn die Sprache der Rootseite nachträglich geändert wird, da Contao die restlichen Seiten nicht mit der neuen anpasst!
 * Öffne anschliessend die "Einstellungen" unter "System" in der linken Backend-Modul-Leiste
 * Navigiere zum Abschnitt (Mehrsprachige Inhalte (i18nl10n)"
 * Über "Seitensprachen" kannst du festlegen, welche Sprachen für deine Website verfügbar sind
-    ** Beachte, dass hier auch die Fallbacksprache angegeben werden muss!
-    ** Die Reihenfolge der Sprachen legt auch die Reihenfolge in der Sprachwahl des Frontends fest
-    ** Es können jeder Zeit neue Sprachen hinzugefügt oder nicht mehr benötigte entfernt werden
+    * Beachte, dass hier auch die Fallbacksprache angegeben werden muss!
+    * Die Reihenfolge der Sprachen legt auch die Reihenfolge in der Sprachwahl des Frontends fest
+    * Es können jeder Zeit neue Sprachen hinzugefügt oder nicht mehr benötigte entfernt werden
 * Die Option "Standardsprache" gibt nochmals die Fallback-Sprache der Root-Seite wieder
 * Abschliessend *kann* noch **eine** der Optionen "Alias mit Sprachkürzel erweitern" oder "Die Sprache zur URL hinzufügen" gewählt werden
 
