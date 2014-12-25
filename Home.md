@@ -9,9 +9,9 @@ Feel free to contact me so I can give you write access to this guide if you have
 \\
 \\
 ##  Contao 2.11
-###  [Settings]
-###  [Settings]
-###  [Settings]
+###  [Intro](Intro)
+###  [Installation](Installation)
+###  [Settings](Settings)
 ###  [Adding languages to a page](Adding_languages_to_a_page)
 ###  [Adding multilanguage articles](Adding_multilanguage_articles)
 ###  [Translating Content elements](Translating_Content_elements)
@@ -20,7 +20,7 @@ Feel free to contact me so I can give you write access to this guide if you have
 ###  [Making it work with Isotope eCommerce](Making_it_work_with_Isotope_eCommerce)
 \\
 \\
-###  [Supporters]
+###  [Supporters](Supporters)
 //
 //
 Have fun!
