@@ -4,8 +4,16 @@ Here are some short articles I set up for you to get started.
 Feel free to contact me so I can give you write access to this guide if you have knowledge to share.  
 
 ##  Contao 3
-### [Deutsch](v1_de)
-###  [Roadmap](contao3-roadmap)
+### [1.3.0 - Suche (de)](v1_search_de)
+### 1.0 Deutsch
+1. [Intro](v1_intro_de)
+1. [Installation](v1_install_de)
+1. [Einstellungen](v1_settings_de)
+1. [Frontend-Module einrichten](v1_fe_module_de)
+1. [Seiten übersetzen](v1_page_de)
+1. [Inhaltselemente übersetzen](v1_content_de)
+1. [Nachrichten und andere Module übersetzen](v1_modules_de)
+### [Roadmap](contao3-roadmap)
 
 
 ##  Contao 2.11
